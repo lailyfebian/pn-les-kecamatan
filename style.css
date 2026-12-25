@@ -157,44 +157,47 @@ button,
     object-fit: contain;
 }
 
-/* ========================================
-   HERO SECTION
-======================================== */
+/* HERO SECTION */
 .header-beranda {
     position: relative;
-    padding: 125px 0 60px;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+    padding: 125px 20px 60px;
     border-radius: 0 0 20px 20px;
-    background-color: var(--makala-dark);
+    background: #581014;
     background-image:
         linear-gradient(
             110deg,
             rgba(88, 16, 20, 0.96),
-            rgba(139, 23, 28, 0.84)
-        ),
-        url("images/bg-hero.png");
+            rgba(139, 23, 28, 0.88)
+        );
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    color: var(--makala-white);
+    color: #FFFFFF;
 }
 
 .header-beranda .hero-layout {
     display: grid;
-    grid-template-columns: 1.1fr 1fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
     align-items: center;
     gap: 32px;
+    max-width: 1140px;
+    margin: 0 auto;
 }
 
 .header-beranda .text-header {
     min-width: 0;
+    min-height: 0;
     text-align: left;
 }
 
 .header-beranda h1 {
     margin: 0 0 20px;
     padding: 0;
-    color: var(--makala-yellow);
-    font-family: var(--makala-heading-font);
+    color: #FFD400;
+    font-family: 'Roboto', sans-serif;
     font-size: 36px;
     font-weight: 800;
     line-height: 1.15;
@@ -204,17 +207,20 @@ button,
 .header-beranda .text-header p,
 .header-beranda .text-header ul li {
     margin: 0 0 14px;
-    color: var(--makala-white);
-    font-family: var(--makala-body-font);
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
     text-align: left;
 }
 
-/* ========================================
-   HERO IMAGE & DEKORASI
-======================================== */
+.header-beranda .text-header ul {
+    margin: 0 0 14px;
+    padding-left: 20px;
+}
+
+/* HERO IMAGE */
 .header-beranda .image-header {
     position: relative;
     isolation: isolate;
@@ -233,18 +239,16 @@ button,
     border-radius: 8px 36px 8px 36px;
 }
 
-/* Frame kuning di belakang gambar */
 .header-beranda .image-header::before {
     content: "";
     position: absolute;
     z-index: 0;
     inset: 8px 5px 8px 24px;
-    border: 2px solid var(--makala-yellow);
+    border: 2px solid #FFD400;
     border-radius: 8px 36px 8px 36px;
     pointer-events: none;
 }
 
-/* Aksen garis miring di kiri bawah */
 .header-beranda .image-header::after {
     content: "";
     position: absolute;
@@ -255,26 +259,24 @@ button,
     height: 16px;
     background: repeating-linear-gradient(
         120deg,
-        var(--makala-yellow) 0 4px,
+        #FFD400 0 4px,
         transparent 4px 10px
     );
     pointer-events: none;
 }
 
-/* ========================================
-   BUTTON
-======================================== */
+/* BUTTON */
 .header-beranda .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     margin-top: 6px;
     padding: 12px 26px;
-    border: 1px solid var(--makala-yellow);
+    border: 1px solid #FFD400;
     border-radius: 8px;
-    background: var(--makala-yellow);
-    color: var(--makala-dark);
-    font-family: var(--makala-heading-font);
+    background: #FFD400;
+    color: #581014;
+    font-family: 'Roboto', sans-serif;
     font-size: 15px;
     font-weight: 700;
     line-height: 1.4;
@@ -284,21 +286,19 @@ button,
 
 .header-beranda .btn:hover,
 .header-beranda .btn:focus-visible {
-    background: var(--makala-white);
-    border-color: var(--makala-white);
-    color: var(--makala-red);
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #8B171C;
 }
 
-/* ========================================
-   TABLET
-======================================== */
+/* TABLET */
 @media (max-width: 991.98px) {
     .header-beranda {
-        padding: 55px 0 40px;
+        padding: 55px 20px 40px;
     }
 
     .header-beranda .hero-layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 24px;
     }
 
@@ -313,34 +313,43 @@ button,
     }
 }
 
-/* ========================================
-   MOBILE
-======================================== */
+/* MOBILE */
 @media (max-width: 767.98px) {
     .header-beranda {
-        padding: 36px 0 30px;
+        padding: 24px 16px 28px;
         border-radius: 0 0 15px 15px;
     }
 
     .header-beranda .hero-layout {
-        gap: 20px;
+        gap: 16px;
+        align-items: start;
+    }
+
+    .header-beranda .text-header {
+        height: auto;
+        margin: 0;
+        padding: 0;
     }
 
     .header-beranda h1 {
-        margin-bottom: 16px;
+        margin-bottom: 12px;
         font-size: 28px;
         line-height: 1.2;
     }
 
     .header-beranda .text-header p,
     .header-beranda .text-header ul li {
-        margin-bottom: 12px;
+        margin-bottom: 10px;
         font-size: 14px;
-        line-height: 1.7;
+        line-height: 1.65;
+    }
+
+    .header-beranda .text-header ul {
+        margin-bottom: 10px;
     }
 
     .header-beranda .image-header {
-        padding: 12px 12px 18px 8px;
+        padding: 8px 10px 14px 4px;
     }
 
     .header-beranda .image-header img,
@@ -349,16 +358,17 @@ button,
     }
 
     .header-beranda .image-header::before {
-        inset: 4px 2px 5px 16px;
+        inset: 2px 2px 4px 14px;
     }
 
     .header-beranda .image-header::after {
         width: 48px;
         height: 12px;
-        bottom: 6px;
+        bottom: 4px;
     }
 
     .header-beranda .btn {
+        margin-top: 4px;
         padding: 10px 22px;
         font-size: 14px;
     }
