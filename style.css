@@ -145,7 +145,7 @@ button,
     padding: 4px 8px;
     color: var(--makala-red);
     font-family: var(--makala-heading-font);
-    font-size: 12px;
+    font-size: 10px !important;
     font-weight: 700;
     text-decoration: none;
 }
@@ -335,6 +335,7 @@ button,
         margin-bottom: 12px;
         font-size: 28px;
         line-height: 1.2;
+        padding-top: 50px;
     }
 
     .header-beranda .text-header p,
@@ -2208,6 +2209,11 @@ button,
         font-size: 10px;
     }
 
+    .header-mobile .menu .nav-link span {
+        font-size: 10px !important;
+        line-height: 1.2;
+    }
+
     /* Akhir global CSS */
 
     /* Header */
@@ -2561,7 +2567,6 @@ button,
 }
 
 
-
 /* ==============================
    PN BENEFIT SECTION
 ============================== */
@@ -2775,6 +2780,7 @@ button,
         padding: 22px 19px;
     }
 
+    /* IKON MOBILE */
     .pn-benefit-icon {
         width: 54px;
         height: 54px;
@@ -2782,8 +2788,10 @@ button,
         border-radius: 11px;
     }
 
-    .pn-benefit-icon i {
-        font-size: 27px;
+    .pn-benefit-icon i,
+    .pn-benefit-icon i::before {
+        font-size: 32px !important;
+        line-height: 1 !important;
     }
 
     .pn-benefit-card h3 {
@@ -2796,7 +2804,6 @@ button,
         line-height: 1.75;
     }
 }
-
 /* ==============================
    CPNS PERSONAL SECTION
 ============================== */
@@ -3668,7 +3675,6 @@ button,
     }
 }
 
-
 /* ==============================
    PN TUTOR SECTION
 ============================== */
@@ -3847,23 +3853,23 @@ button,
     }
 
     .pn-tutor-item {
-        grid-template-columns: 36px minmax(0, 1fr);
+        grid-template-columns: 54px minmax(0, 1fr);
         gap: 12px;
         padding: 18px 0;
     }
 
+    /* NOMOR MOBILE */
     .pn-tutor-number {
-        width: 36px;
-        height: 36px;
-        border-radius: 8px;
-        font-size: 15px;
+        width: 54px;
+        height: 54px;
+        border-radius: 11px;
+        font-size: 22px;
     }
 
     .pn-tutor-content h3 {
         font-size: 18px !important;
     }
 }
-
 /* ==============================
    PN AREA SECTION
 ============================== */
@@ -4055,6 +4061,25 @@ button,
         padding: 20px 16px;
     }
 
+    /* MOBILE ICON BOX */
+
+    .pn-area-section .pn-area-card .pn-area-icon {
+        width: 54px !important;
+        height: 54px !important;
+        min-width: 54px !important;
+        min-height: 54px !important;
+        flex: 0 0 54px !important;
+        border-radius: 11px;
+    }
+
+    /* MOBILE ICON SIZE */
+
+    .pn-area-section .pn-area-card .pn-area-icon i,
+    .pn-area-section .pn-area-card .pn-area-icon i::before {
+        font-size: 32px !important;
+        line-height: 1 !important;
+    }
+
     .pn-area-heading p,
     .pn-area-content p {
         font-size: 14px;
@@ -4065,7 +4090,6 @@ button,
         margin-bottom: 8px;
     }
 }
-
 /* PN METHOD SECTION */
 .pn-method-section {
     --method-red: #8B171C;
@@ -4266,8 +4290,24 @@ button,
         font-size: 14px;
         line-height: 1.75;
     }
-}
 
+    /* MOBILE ICON BOX */
+    .pn-method-section .pn-method-heading .pn-method-icon {
+        width: 54px !important;
+        height: 54px !important;
+        min-width: 54px !important;
+        min-height: 54px !important;
+        flex: 0 0 54px !important;
+        border-radius: 11px;
+    }
+
+    /* MOBILE ICON SIZE */
+    .pn-method-section .pn-method-heading .pn-method-icon i,
+    .pn-method-section .pn-method-heading .pn-method-icon i::before {
+        font-size: 32px !important;
+        line-height: 1 !important;
+    }
+}
 /* PN LEARNING STEPS */
 .pn-steps-section {
     --steps-red: #8B171C;
@@ -4438,7 +4478,7 @@ button,
     }
 
     .pn-steps-item {
-        padding: 0 0 22px 58px;
+        padding: 0 0 22px 70px;
     }
 
     .pn-steps-item:last-child {
@@ -4447,26 +4487,35 @@ button,
 
     .pn-steps-visual {
         position: static;
+        min-height: 20px;
         margin-bottom: 8px;
     }
 
-    .pn-steps-icon {
+    /* MOBILE ICON BOX */
+    .pn-steps-section .pn-steps-item .pn-steps-icon {
         position: absolute;
         top: 0;
         left: 0;
-        width: 42px;
-        height: 42px;
-        border-radius: 9px;
+        width: 54px !important;
+        height: 54px !important;
+        min-width: 54px !important;
+        min-height: 54px !important;
+        border-radius: 11px;
     }
 
-    .pn-steps-icon i {
-        font-size: 21px;
+    /* MOBILE ICON SIZE */
+    .pn-steps-section .pn-steps-icon i,
+    .pn-steps-section .pn-steps-icon i::before {
+        font-size: 32px !important;
+        line-height: 1 !important;
     }
 
-    .pn-steps-item:not(:last-child) .pn-steps-visual::after {
-        top: 50px;
+    /* MOBILE CONNECTOR */
+    .pn-steps-section .pn-steps-item:not(:last-child) .pn-steps-visual::after {
+        display: block;
+        top: 62px;
         bottom: 8px;
-        left: 20px;
+        left: 26px;
         width: 0;
         border-top: 0;
         border-left: 2px dashed #E2C5C3;
